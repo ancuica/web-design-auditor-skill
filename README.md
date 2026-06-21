@@ -1,5 +1,8 @@
 # web-design-auditor-skill
 
+> [!NOTE]
+> This skill is now part of a combined project — the full **analyze → template → audit** loop lives at **[ancuica/web-design-pipeline](https://github.com/ancuica/web-design-pipeline)** (see `skills/web-design-auditor`). This standalone repo remains available, but new work happens in the combined project.
+
 An [agent skill](https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview) that audits how faithfully a **built website** embodies the **design system** described in a website-analysis note. It grades palette, typography, layout grammars, voice, naming, accessibility — and especially whether the site's defining **"one move"** survived — then returns a scored report and a prioritized punch list.
 
 It's the verification step that closes the loop:
